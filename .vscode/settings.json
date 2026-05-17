@@ -1,0 +1,4 @@
+{
+    "dotnet.defaultSolution": "AuthServer.sln",
+    "explorer.compactFolders": false
+}
